@@ -1,4 +1,12 @@
 # > 腾讯云代码助手 WorkBuddy
+# ===== 核心：登录 + 主链路（必留）=====
 DOMAIN-SUFFIX,workbuddy.cn
+DOMAIN-SUFFIX,codebuddy.cn
 DOMAIN,copilot.tencent.com
-DOMAIN,galileotelemetry.tencent.com
+DOMAIN,copilot-invite.tencent.com
+DOMAIN,api.copilot.tencent.com
+DOMAIN,workbuddy.qq.com
+
+# ===== 登录页 / 静态资源 CDN（建议留，缺了易白屏）=====
+DOMAIN,acc-1258344699.cos.accelerate.myqcloud.com
+DOMAIN,cs-res-1258344699.file.myqcloud.com
